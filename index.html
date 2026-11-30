@@ -7,19 +7,17 @@
   <meta name="description" content="Portfolio of Akhil Yeddu - 3rd-year BSc. Data Science &amp; AI student at IIT Guwahati. Full Stack Developer (MERN) and Agentic AI Engineer." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..700&family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
   <script>
     (function() {
       try {
         var savedTheme = localStorage.getItem('portfolio-theme');
-        var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-        if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
-          document.documentElement.classList.add('light-theme');
+        if (savedTheme === 'dark') {
+          document.documentElement.classList.add('dark-theme');
           document.addEventListener('DOMContentLoaded', function() {
             if (document.body) {
-              document.body.classList.remove('dark-theme');
-              document.body.classList.add('light-theme');
+              document.body.classList.add('dark-theme');
             }
           });
         }
@@ -27,18 +25,63 @@
     })();
   </script>
 </head>
-<body class="dark-theme">
-  <!-- Toast notification -->
+<body>
+
+  <!-- =====================================================================
+       INTRO SPLASH SCREEN
+       Full-screen name reveal. Scroll / touch / key to dismiss.
+       ===================================================================== -->
+  <div id="intro-screen" role="presentation" aria-hidden="true">
+    <!-- Top curtain half -->
+    <div class="intro-curtain intro-curtain-top"></div>
+    <!-- Bottom curtain half -->
+    <div class="intro-curtain intro-curtain-bottom"></div>
+
+    <!-- Name content (stays in place as curtains part) -->
+    <div class="intro-content">
+      <p class="intro-greeting">Hi, I'm</p>
+      <h1 class="intro-name">
+        <span class="intro-word" style="--i:0">Akhil</span>
+        <span class="intro-word intro-word-serif" style="--i:1">Yeddu</span>
+      </h1>
+      <p class="intro-tagline">
+        <span class="intro-tag-word" style="--j:0">Full-Stack</span>
+        <span class="intro-tag-word" style="--j:1">Developer</span>
+        <span class="intro-tag-word" style="--j:2">&amp;</span>
+        <span class="intro-tag-word" style="--j:3">AI</span>
+        <span class="intro-tag-word" style="--j:4">Engineer</span>
+      </p>
+
+      <div class="intro-scroll-hint">
+        <div class="intro-scroll-mouse">
+          <div class="intro-scroll-wheel"></div>
+        </div>
+        <span>scroll to explore</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+
+
+<!-- Toast notification -->
   <div id="toast" class="toast">Email copied to clipboard!</div>
 
-  <!-- Background decorative glows -->
-  <div class="glow-bg glow-1"></div>
-  <div class="glow-bg glow-2"></div>
-  <div class="glow-bg glow-3"></div>
+  <!-- Ambient warm background drifting blobs -->
+  <div class="blob-bg blob-1" aria-hidden="true"></div>
+  <div class="blob-bg blob-2" aria-hidden="true"></div>
+  <div class="blob-bg blob-3" aria-hidden="true"></div>
 
   <!-- Navigation -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="nav-brand" aria-label="Akhil Yeddu – Home">
+        <span class="brand-monogram">AY</span>
+        <span class="brand-name">Akhil Yeddu</span>
+      </a>
+
       <nav class="nav-menu" id="nav-menu">
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
@@ -72,11 +115,11 @@
         <div class="hero-content">
           <div class="badge-pill">
             <span class="status-indicator"></span>
-            <span>BSc. Data Science &amp; AI @ IIT Guwahati &bull; Available for Internships</span>
+            <span>BSc. Data Science &amp; AI @ IIT Guwahati</span>
           </div>
           <h1 class="hero-title">
-            Hi, I'm <span class="gradient-text">Akhil Yeddu</span>.
-            <br>Building Full-Stack Systems &amp; Agentic AI.
+            <span class="hero-title-line">Hi, I'm <span class="hero-name-serif">Akhil Yeddu</span>.</span>
+            <span class="hero-title-line">Building <span class="caramel-sweep">Full-Stack Systems</span> &amp; <span class="caramel-sweep">Agentic AI</span>.</span>
           </h1>
           <p class="hero-description">
             Third-year undergrad at <strong>IIT Guwahati</strong> crafting end-to-end web applications and intelligent autonomous agents. Skilled in <strong>React, Node.js, Express, MongoDB, AWS</strong>, alongside modern <strong>LangChain, Vision LLMs, and multi-modal AI workflows</strong>.
@@ -114,7 +157,7 @@
           <div class="profile-card-glass">
             <div class="profile-card-top">
               <div class="avatar-ring">
-                <img src="profile.jpg" alt="Akhil Yeddu" class="avatar-dp" />
+                <img src="profile.jpg" alt="Akhil Yeddu" class="avatar-dp" width="116" height="116" loading="eager" />
               </div>
               <div class="profile-meta">
                 <h3>Akhil Yeddu</h3>
@@ -569,6 +612,70 @@
               </p>
             </div>
 
+            <!-- DevTinder Project Showcase Slideshow -->
+            <div class="project-visual-banner">
+              <div class="project-slideshow" data-slideshow="devtinder" tabindex="0" aria-label="DevTinder interactive preview slideshow">
+                <div class="slideshow-window-bar">
+                  <div class="dots-group"><span></span><span></span><span></span></div>
+                  <div class="slideshow-url-bar">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    <span>devtinder-web.vercel.app</span>
+                  </div>
+                  <div class="slideshow-counter"><span class="current-slide">1</span> / 7</div>
+                </div>
+
+                <div class="slideshow-viewport">
+                  <div class="slides-track">
+                    <div class="slide-item active">
+                      <img src="images/devtinder/devtinder-1.png" alt="DevTinder — Membership & Subscription Pricing" loading="lazy" />
+                      <div class="slide-caption">Membership &amp; Subscription Plans</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/devtinder/devtinder-2.png" alt="DevTinder — Connection Requests" loading="lazy" />
+                      <div class="slide-caption">Connection Requests Management</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/devtinder/devtinder-3.png" alt="DevTinder — Real-Time Live Chat" loading="lazy" />
+                      <div class="slide-caption">Instant Real-Time Chat (Socket.io)</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/devtinder/devtinder-4.jpg" alt="DevTinder — Developer Discovery Feed" loading="lazy" />
+                      <div class="slide-caption">Developer Discovery Feed (Swipes)</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/devtinder/devtinder-5.jpg" alt="DevTinder — Profile Editing" loading="lazy" />
+                      <div class="slide-caption">Developer Profile Customization</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/devtinder/devtinder-6.png" alt="DevTinder — Razorpay Payment Gateway Checkout" loading="lazy" />
+                      <div class="slide-caption">Razorpay Payment Gateway Checkout</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/devtinder/devtinder-7.png" alt="DevTinder — Razorpay Payment Confirmation" loading="lazy" />
+                      <div class="slide-caption">Payment Verification &amp; Confirmation</div>
+                    </div>
+                  </div>
+
+                  <button class="slide-nav-btn prev-btn" aria-label="Previous image">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                  </button>
+                  <button class="slide-nav-btn next-btn" aria-label="Next image">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </button>
+                </div>
+
+                <div class="slideshow-dots">
+                  <button class="dot-btn active" data-index="0" aria-label="Slide 1"></button>
+                  <button class="dot-btn" data-index="1" aria-label="Slide 2"></button>
+                  <button class="dot-btn" data-index="2" aria-label="Slide 3"></button>
+                  <button class="dot-btn" data-index="3" aria-label="Slide 4"></button>
+                  <button class="dot-btn" data-index="4" aria-label="Slide 5"></button>
+                  <button class="dot-btn" data-index="5" aria-label="Slide 6"></button>
+                  <button class="dot-btn" data-index="6" aria-label="Slide 7"></button>
+                </div>
+              </div>
+            </div>
+
             <div class="project-details-grid">
               <div class="project-bullet-column">
                 <h4>Engineering Highlights</h4>
@@ -624,6 +731,50 @@
               <p class="project-tagline">
                 A high-performance food ordering platform with live restaurant discovery, dynamic category filters, custom React hooks, Redux Toolkit cart architecture, and unit/integration test coverage.
               </p>
+            </div>
+
+            <!-- EatZilla Project Showcase Slideshow -->
+            <div class="project-visual-banner">
+              <div class="project-slideshow" data-slideshow="eatzilla" tabindex="0" aria-label="EatZilla interactive preview slideshow">
+                <div class="slideshow-window-bar">
+                  <div class="dots-group"><span></span><span></span><span></span></div>
+                  <div class="slideshow-url-bar">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    <span>eatzilla-food.app</span>
+                  </div>
+                  <div class="slideshow-counter"><span class="current-slide">1</span> / 3</div>
+                </div>
+
+                <div class="slideshow-viewport">
+                  <div class="slides-track">
+                    <div class="slide-item active">
+                      <img src="images/eatzilla/eatzilla-3.jpg" alt="EatZilla — Restaurant Discovery Feed" loading="lazy" />
+                      <div class="slide-caption">Restaurant Discovery &amp; Live Search</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/eatzilla/eatzilla-2.png" alt="EatZilla — Restaurant Menu & Accordions" loading="lazy" />
+                      <div class="slide-caption">Restaurant Menu &amp; Category Accordions</div>
+                    </div>
+                    <div class="slide-item">
+                      <img src="images/eatzilla/eatzilla-1.png" alt="EatZilla — Redux Cart & Checkout" loading="lazy" />
+                      <div class="slide-caption">Redux Toolkit Cart &amp; Checkout</div>
+                    </div>
+                  </div>
+
+                  <button class="slide-nav-btn prev-btn" aria-label="Previous image">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                  </button>
+                  <button class="slide-nav-btn next-btn" aria-label="Next image">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </button>
+                </div>
+
+                <div class="slideshow-dots">
+                  <button class="dot-btn active" data-index="0" aria-label="Slide 1"></button>
+                  <button class="dot-btn" data-index="1" aria-label="Slide 2"></button>
+                  <button class="dot-btn" data-index="2" aria-label="Slide 3"></button>
+                </div>
+              </div>
             </div>
 
             <div class="project-details-grid">
@@ -887,6 +1038,16 @@
         <!-- Injected via script.js -->
       </div>
     </div>
+  </div>
+
+  <!-- Floating Scroll Navigation Controls -->
+  <div class="scroll-nav-dock" aria-label="Page navigation controls">
+    <button class="scroll-nav-btn" id="scroll-bottom-btn" aria-label="Scroll to bottom" title="Scroll to bottom">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+    </button>
+    <button class="scroll-nav-btn hidden" id="scroll-top-btn" aria-label="Scroll to top" title="Scroll to top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
   </div>
 
   <script src="script.js"></script>

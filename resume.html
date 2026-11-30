@@ -15,11 +15,11 @@
       padding: 0;
     }
     html, body {
-      font-family: 'Calibri', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-      color: #111827;
-      line-height: 1.24;
+      font-family: 'DM Sans', 'Calibri', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      color: #2E1F16;
+      line-height: 1.25;
       font-size: 9.3pt;
-      background: #f1f5f9;
+      background: #FFFBF3;
       -webkit-font-smoothing: antialiased;
     }
     body {
@@ -32,43 +32,46 @@
       justify-content: space-between;
       align-items: center;
       padding: 10px 18px;
-      background: #0f172a;
-      color: #ffffff;
-      border-radius: 6px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      background: #2E1F16;
+      color: #FFFBF3;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(107, 74, 51, 0.15);
     }
     .print-bar button {
-      background: #2563eb;
-      color: white;
+      background: #B8793E;
+      color: #FFFBF3;
       border: none;
-      padding: 8px 16px;
+      padding: 8px 18px;
       font-size: 13px;
       font-weight: 600;
-      border-radius: 4px;
+      border-radius: 9999px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: background 0.2s;
+      transition: background 0.2s, transform 0.2s;
     }
     .print-bar button:hover {
-      background: #1d4ed8;
+      background: #A66B33;
+      transform: translateY(-1px);
     }
     .print-bar a {
-      color: #93c5fd;
+      color: #E8D9BD;
       text-decoration: none;
       font-size: 13px;
     }
     .print-bar a:hover {
+      color: #FFFBF3;
       text-decoration: underline;
     }
     .page-container {
       max-width: 816px;
       margin: 0 auto;
-      background: #ffffff;
+      background: #FAF8F5;
+      border: 1px solid #E8D9BD;
       padding: 34px 42px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-      border-radius: 4px;
+      box-shadow: 0 6px 25px rgba(107, 74, 51, 0.08);
+      border-radius: 6px;
     }
     header {
       text-align: center;
@@ -78,7 +81,7 @@
       font-size: 19pt;
       font-weight: 700;
       letter-spacing: 0.4px;
-      color: #0f172a;
+      color: #2E1F16;
       text-transform: uppercase;
       line-height: 1.1;
       margin-bottom: 2px;
@@ -86,15 +89,15 @@
     .subtitle {
       font-size: 9.8pt;
       font-weight: 600;
-      color: #1e293b;
+      color: #6B4A33;
       margin-bottom: 2px;
     }
     .contacts {
       font-size: 8.9pt;
-      color: #334155;
+      color: #6B4A33;
     }
     .contacts a {
-      color: #0284c7;
+      color: #B8793E;
       text-decoration: none;
     }
     .contacts a:hover {
@@ -102,15 +105,15 @@
     }
     .sep {
       margin: 0 3px;
-      color: #64748b;
+      color: #C9A77C;
     }
     .section-title {
       font-size: 9.9pt;
       font-weight: 700;
-      color: #0f172a;
+      color: #2E1F16;
       text-transform: uppercase;
       letter-spacing: 0.3px;
-      border-bottom: 1px solid #0f172a;
+      border-bottom: 1.5px solid #B8793E;
       padding-bottom: 1px;
       margin-top: 6px;
       margin-bottom: 3.5px;
@@ -118,16 +121,17 @@
     p.summary {
       font-size: 8.95pt;
       text-align: justify;
-      color: #1e293b;
+      color: #6B4A33;
       line-height: 1.25;
     }
     .skills-category {
       font-size: 8.9pt;
       margin-bottom: 1.5px;
       line-height: 1.23;
+      color: #2E1F16;
     }
     .skills-category strong {
-      color: #0f172a;
+      color: #2E1F16;
       font-weight: 700;
     }
     .project-header {
@@ -140,10 +144,10 @@
     .project-title {
       font-size: 9.2pt;
       font-weight: 700;
-      color: #0f172a;
+      color: #2E1F16;
     }
     .project-title a {
-      color: #0284c7;
+      color: #B8793E;
       text-decoration: none;
       font-weight: 600;
     }
@@ -152,7 +156,7 @@
     }
     .project-tech {
       font-size: 8.7pt;
-      color: #334155;
+      color: #6B4A33;
       font-weight: 500;
       margin-bottom: 1.5px;
     }
@@ -164,7 +168,7 @@
     ul.bullet-list li {
       font-size: 8.85pt;
       line-height: 1.23;
-      color: #1e293b;
+      color: #2E1F16;
       margin-bottom: 1px;
       text-align: justify;
     }
@@ -177,30 +181,30 @@
     }
     .edu-name {
       font-weight: 700;
-      color: #0f172a;
+      color: #2E1F16;
     }
     .edu-date {
       font-weight: 600;
-      color: #334155;
+      color: #6B4A33;
       font-size: 8.8pt;
     }
     .edu-details {
       font-size: 8.75pt;
-      color: #334155;
+      color: #6B4A33;
       margin-bottom: 2px;
     }
     .other-projects {
       font-size: 8.85pt;
       margin-top: 3px;
       margin-bottom: 2px;
-      color: #1e293b;
+      color: #2E1F16;
       line-height: 1.23;
     }
     .other-projects strong {
-      color: #0f172a;
+      color: #2E1F16;
     }
     .other-projects a {
-      color: #0284c7;
+      color: #B8793E;
       text-decoration: none;
     }
 
