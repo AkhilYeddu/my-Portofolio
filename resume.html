@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhil Yeddu - Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.35in 0.45in 0.32in 0.45in;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      font-family: 'Calibri', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      color: #111827;
+      line-height: 1.24;
+      font-size: 9.3pt;
+      background: #f1f5f9;
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      padding: 20px 0;
+    }
+    .print-bar {
+      max-width: 816px;
+      margin: 0 auto 14px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 18px;
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .print-bar button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+    .print-bar button:hover {
+      background: #1d4ed8;
+    }
+    .print-bar a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .print-bar a:hover {
+      text-decoration: underline;
+    }
+    .page-container {
+      max-width: 816px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 34px 42px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      border-radius: 4px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #0f172a;
+      text-transform: uppercase;
+      line-height: 1.1;
+      margin-bottom: 2px;
+    }
+    .subtitle {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 2px;
+    }
+    .contacts {
+      font-size: 8.9pt;
+      color: #334155;
+    }
+    .contacts a {
+      color: #0284c7;
+      text-decoration: none;
+    }
+    .contacts a:hover {
+      text-decoration: underline;
+    }
+    .sep {
+      margin: 0 3px;
+      color: #64748b;
+    }
+    .section-title {
+      font-size: 9.9pt;
+      font-weight: 700;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      border-bottom: 1px solid #0f172a;
+      padding-bottom: 1px;
+      margin-top: 6px;
+      margin-bottom: 3.5px;
+    }
+    p.summary {
+      font-size: 8.95pt;
+      text-align: justify;
+      color: #1e293b;
+      line-height: 1.25;
+    }
+    .skills-category {
+      font-size: 8.9pt;
+      margin-bottom: 1.5px;
+      line-height: 1.23;
+    }
+    .skills-category strong {
+      color: #0f172a;
+      font-weight: 700;
+    }
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-top: 4px;
+      margin-bottom: 1px;
+    }
+    .project-title {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .project-title a {
+      color: #0284c7;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .project-title a:hover {
+      text-decoration: underline;
+    }
+    .project-tech {
+      font-size: 8.7pt;
+      color: #334155;
+      font-weight: 500;
+      margin-bottom: 1.5px;
+    }
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 15px;
+      margin-bottom: 2px;
+    }
+    ul.bullet-list li {
+      font-size: 8.85pt;
+      line-height: 1.23;
+      color: #1e293b;
+      margin-bottom: 1px;
+      text-align: justify;
+    }
+    .edu-entry {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9.1pt;
+      margin-top: 2px;
+    }
+    .edu-name {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .edu-date {
+      font-weight: 600;
+      color: #334155;
+      font-size: 8.8pt;
+    }
+    .edu-details {
+      font-size: 8.75pt;
+      color: #334155;
+      margin-bottom: 2px;
+    }
+    .other-projects {
+      font-size: 8.85pt;
+      margin-top: 3px;
+      margin-bottom: 2px;
+      color: #1e293b;
+      line-height: 1.23;
+    }
+    .other-projects strong {
+      color: #0f172a;
+    }
+    .other-projects a {
+      color: #0284c7;
+      text-decoration: none;
+    }
+
+    @media print {
+      body {
+        background: transparent !important;
+        padding: 0 !important;
+      }
+      .print-bar {
+        display: none !important;
+      }
+      .page-container {
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <span><strong>Akhil Yeddu</strong> &bull; Resume (ATS-Optimized &bull; 1-Page Format)</span>
+    <div>
+      <a href="./portfolio.html" style="margin-right: 14px;">&larr; Back to Portfolio</a>
+      <button onclick="window.print()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"></path><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+        Print / Save as PDF
+      </button>
+    </div>
+  </div>
+
+  <div class="page-container">
+    <header>
+      <h1>AKHIL YEDDU</h1>
+      <div class="subtitle">Full Stack Developer (MERN) | BSc. Data Science &amp; AI, IIT Guwahati</div>
+      <div class="contacts">
+        +91-8919562972 <span class="sep">|</span>
+        <a href="mailto:akhilkiu10@gmail.com">akhilkiu10@gmail.com</a> <span class="sep">|</span>
+        <a href="https://linkedin.com/in/akhil-yeddu" target="_blank">linkedin.com/in/akhil-yeddu</a> <span class="sep">|</span>
+        <a href="https://github.com/AkhilYeddu" target="_blank">github.com/AkhilYeddu</a>
+      </div>
+    </header>
+
+    <div class="section-title">Professional Summary</div>
+    <p class="summary">
+      Third-year Data Science &amp; AI student at IIT Guwahati who builds and ships full-stack web applications: React frontends, secure Node/Express REST APIs, MongoDB data modeling, payments, real-time chat, and AWS deployment. Strong in JavaScript (ES6+), data structures &amp; algorithms, and clean component design. Seeking a Full Stack Web Development Internship.
+    </p>
+
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-category"><strong>Languages:</strong> JavaScript (ES6+), Python, C#, HTML5, CSS3, SQL</div>
+    <div class="skills-category"><strong>Frontend:</strong> React.js, Redux Toolkit, React Router, Context API, Vite, Parcel, Tailwind CSS, DaisyUI, Responsive Design, Streamlit</div>
+    <div class="skills-category"><strong>Backend:</strong> Node.js, Express.js, RESTful APIs, JWT Authentication, Middleware, Socket.io (WebSockets), node-cron, bcrypt</div>
+    <div class="skills-category"><strong>AI &amp; Agentic Systems:</strong> LangChain, Groq API, Multi-Modal Vision LLMs, Function Calling / Agent Tools, Prompt Engineering</div>
+    <div class="skills-category"><strong>Database:</strong> MongoDB, MongoDB Atlas, Mongoose, SQLite, PostgreSQL, Schema Design, Compound Indexes, Query Operators</div>
+    <div class="skills-category"><strong>Cloud &amp; DevOps:</strong> AWS (EC2, SES, IAM), Nginx, PM2, Cloudflare (DNS, SSL), Linux (Ubuntu), Vercel, SSH</div>
+    <div class="skills-category"><strong>Tools &amp; Testing:</strong> Git, GitHub, Postman, Jest, React Testing Library, Razorpay API, Webhooks, ESLint, VS Code</div>
+
+    <div class="section-title">Projects</div>
+
+    <!-- DevTinder -->
+    <div class="project-header">
+      <div class="project-title">
+        DevTinder | Full-Stack Developer Networking Platform |
+        <a href="https://devtinder-web.vercel.app/" target="_blank">Live Demo</a> |
+        <a href="https://github.com/AkhilYeddu/devTinder" target="_blank">GitHub</a>
+      </div>
+      <div class="project-tech">MongoDB &bull; Express &bull; React &bull; Node.js</div>
+    </div>
+    <ul class="bullet-list">
+      <li>Built a Tinder-style platform where developers browse a feed, send interested/ignore requests, and accept or reject incoming ones, with dedicated connections and pending-requests pages.</li>
+      <li>Secured the API with bcrypt hashing, JWT in HTTP cookies (7-day expiry), a reusable auth middleware, and field-level validation on every POST/PATCH across modular Express routers.</li>
+      <li>Modeled connection requests with Mongoose pre-save hooks and compound indexes; used $or/$and/$nin/$ne queries with populate to serve a duplicate-free, relationship-aware feed.</li>
+      <li>Integrated Razorpay payments (server-side orders, Payment model, webhook verification), real-time one-to-one chat with Socket.io, and daily email notifications using node-cron and Amazon SES.</li>
+      <li>Deployed on AWS EC2 (Ubuntu) with Nginx reverse proxy and PM2, MongoDB Atlas, and a custom domain with SSL via Cloudflare; frontend uses Redux Toolkit and React Router protected routes.</li>
+    </ul>
+
+    <!-- EatZilla -->
+    <div class="project-header">
+      <div class="project-title">
+        EatZilla | Food Ordering Web App |
+        <a href="https://github.com/AkhilYeddu/namaste-react" target="_blank">GitHub</a>
+      </div>
+      <div class="project-tech">React 19 &bull; Redux Toolkit &bull; React Router &bull; Jest</div>
+    </div>
+    <ul class="bullet-list">
+      <li>Built a restaurant discovery and ordering app with live search, a Top Rated (4.5+) filter, shimmer loading UI, collapsible menu categories, and dynamic menu pages via React Router (/restaurants/:id) with an error route.</li>
+      <li>Managed the cart with Redux Toolkit (add, remove, clear) and shared user state with Context API; created custom hooks (useOnlineStatus, useRestaurantMenu) and a higher-order component for promoted restaurant cards.</li>
+      <li>Improved load performance with lazy loading and code splitting (React.lazy, Suspense) on secondary routes; bundled with Parcel and styled with Tailwind CSS.</li>
+      <li>Wrote 12 unit and integration tests with Jest and React Testing Library across 6 suites, including an add-to-cart, view-cart, and clear-cart flow.</li>
+    </ul>
+
+    <!-- Shopping Agent -->
+    <div class="project-header">
+      <div class="project-title">
+        Shopping Agent | Autonomous Multi-Modal AI Shopping Assistant |
+        <a href="https://github.com/AkhilYeddu/Project_Shopping_Agent" target="_blank">GitHub</a>
+      </div>
+      <div class="project-tech">Python &bull; LangChain &bull; Groq &bull; Vision LLM &bull; Streamlit &bull; SQLite</div>
+    </div>
+    <ul class="bullet-list">
+      <li>Engineered an autonomous shopping agent with LangChain and Groq LLMs supporting natural language product discovery, automated rating verification, and transactional ordering with multi-turn memory.</li>
+      <li>Developed custom agent tools for parametric SQL filtering (matching keywords, category, price caps, organic status), real-time review aggregation, and checkout order placement with strict guardrails preventing hallucinated product IDs.</li>
+      <li>Integrated multi-modal vision using vision LLMs to parse uploaded product images into structured JSON attributes (product category, search query, organic badge), automating visual product search and recommendations.</li>
+      <li>Built a responsive Streamlit web application with conversational chat history, image upload workflows, spinner status feedback, and reactive confirmation flows for smooth order execution.</li>
+    </ul>
+
+    <div class="other-projects">
+      <strong>Other Projects:</strong> YouTube Clone (<a href="https://youtube-clone-three-snowy.vercel.app/" target="_blank">Live Demo</a>), responsive UI built with pure HTML5 and CSS3 <span class="sep">|</span> Delivery Driver+, 2D Unity game with C# movement, pickup, scoring, and collision logic.
+    </div>
+
+    <div class="section-title">Education</div>
+    <div class="edu-entry">
+      <div class="edu-name">IIT Guwahati | BSc. in Data Science &amp; Artificial Intelligence</div>
+      <div class="edu-date">2023 &ndash; 2027</div>
+    </div>
+    <div class="edu-details">
+      <em>Relevant Coursework:</em> Data Structures &amp; Algorithms, Machine Learning, Probability &amp; Statistics, Database Systems, Web Technologies
+    </div>
+
+    <div class="edu-entry">
+      <div class="edu-name">FIITJEE Jr. College, Visakhapatnam | Intermediate (MPC)</div>
+      <div class="edu-date">2020 &ndash; 2022</div>
+    </div>
+    <div class="edu-details">Score: 902/1000</div>
+  </div>
+
+</body>
+</html>

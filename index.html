@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akhil Yeddu | Full Stack Developer &amp; Agentic AI Engineer</title>
+  <meta name="description" content="Portfolio of Akhil Yeddu - 3rd-year BSc. Data Science &amp; AI student at IIT Guwahati. Full Stack Developer (MERN) and Agentic AI Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function() {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
+          document.documentElement.classList.add('light-theme');
+          document.addEventListener('DOMContentLoaded', function() {
+            if (document.body) {
+              document.body.classList.remove('dark-theme');
+              document.body.classList.add('light-theme');
+            }
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="dark-theme">
+  <!-- Toast notification -->
+  <div id="toast" class="toast">Email copied to clipboard!</div>
+
+  <!-- Background decorative glows -->
+  <div class="glow-bg glow-1"></div>
+  <div class="glow-bg glow-2"></div>
+  <div class="glow-bg glow-3"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <div class="nav-action-group">
+          <a href="resume.html" class="btn btn-outline btn-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            Resume
+          </a>
+          <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+            <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+        </div>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="status-indicator"></span>
+            <span>BSc. Data Science &amp; AI @ IIT Guwahati &bull; Available for Internships</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Akhil Yeddu</span>.
+            <br>Building Full-Stack Systems &amp; Agentic AI.
+          </h1>
+          <p class="hero-description">
+            Third-year undergrad at <strong>IIT Guwahati</strong> crafting end-to-end web applications and intelligent autonomous agents. Skilled in <strong>React, Node.js, Express, MongoDB, AWS</strong>, alongside modern <strong>LangChain, Vision LLMs, and multi-modal AI workflows</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="Akhil_Yeddu_Resume.pdf" target="_blank" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download Resume PDF</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="social-links-bar">
+            <a href="https://github.com/AkhilYeddu" target="_blank" class="social-link" title="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/akhil-yeddu" target="_blank" class="social-link" title="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <button class="social-link copy-email-btn" onclick="copyEmail()" title="Copy Email">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>akhilkiu10@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card-glass">
+            <div class="profile-card-top">
+              <div class="avatar-ring">
+                <img src="profile.jpg" alt="Akhil Yeddu" class="avatar-dp" />
+              </div>
+              <div class="profile-meta">
+                <h3>Akhil Yeddu</h3>
+                <p>Full Stack &amp; AI Developer</p>
+                <span class="location-badge">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  IIT Guwahati, India
+                </span>
+              </div>
+            </div>
+
+            <div class="code-terminal-card">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="terminal-title">developer_profile.ts</span>
+              </div>
+              <pre class="terminal-code"><code><span class="c-kw">const</span> developer = {
+  <span class="c-prop">name</span>: <span class="c-str">"Akhil Yeddu"</span>,
+  <span class="c-prop">college</span>: <span class="c-str">"IIT Guwahati"</span>,
+  <span class="c-prop">major</span>: <span class="c-str">"Data Science & AI"</span>,
+  <span class="c-prop">focus</span>: [<span class="c-str">"MERN Stack"</span>, <span class="c-str">"Agentic AI"</span>],
+  <span class="c-prop">shipSpeed</span>: <span class="c-str">"high"</span>,
+  <span class="c-prop">openForWork</span>: <span class="c-kw">true</span>
+};</code></pre>
+            </div>
+
+            <div class="metric-tags-row">
+              <div class="metric-item">
+                <span class="metric-val">3+</span>
+                <span class="metric-label">Key Full-Stack Projects</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">IITG</span>
+                <span class="metric-label">DS &amp; AI (2023–27)</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">100%</span>
+                <span class="metric-label">Clean Code &amp; Testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Where Full-Stack Engineering Meets Agentic Intelligence</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-col">
+            <p class="lead-text">
+              I am a third-year undergraduate pursuing a <strong>BSc. in Data Science &amp; Artificial Intelligence at IIT Guwahati</strong>. I bridge strong computer science fundamentals with hands-on software craftsmanship.
+            </p>
+            <p>
+              My journey spans building resilient web architectures — from writing scalable React frontends and secure Express REST APIs to deploying on AWS EC2 with Nginx, PM2, and SSL via Cloudflare. 
+            </p>
+            <p>
+              Simultaneously, leveraging my Data Science &amp; AI curriculum, I develop <strong>agentic AI workflows</strong>: LLM tool calling, multi-modal vision parsing with Groq/Qwen, and conversational decision pipelines built with LangChain and SQLite.
+            </p>
+
+            <div class="about-highlights-grid">
+              <div class="highlight-card">
+                <div class="highlight-icon">⚡</div>
+                <h4>Production MERN</h4>
+                <p>JWT auth cookies, Mongoose compound indexing, Socket.io real-time chat &amp; Razorpay payments.</p>
+              </div>
+              <div class="highlight-card">
+                <div class="highlight-icon">🤖</div>
+                <h4>Agentic AI Systems</h4>
+                <p>Autonomous LLM agents, dynamic SQL tool calling, vision parsing, and hallucination guardrails.</p>
+              </div>
+              <div class="highlight-card">
+                <div class="highlight-icon">☁️</div>
+                <h4>DevOps &amp; Cloud</h4>
+                <p>Linux Ubuntu servers, AWS EC2, Nginx reverse proxy, PM2 process management &amp; Cloudflare DNS.</p>
+              </div>
+              <div class="highlight-card">
+                <div class="highlight-icon">🎯</div>
+                <h4>Testing &amp; Quality</h4>
+                <p>Comprehensive unit and integration testing with Jest and React Testing Library.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats-col">
+            <div class="stat-box-large">
+              <div class="stat-accent-bar"></div>
+              <h3>IIT Guwahati</h3>
+              <p class="stat-sub">BSc. Data Science &amp; Artificial Intelligence</p>
+              <div class="stat-course-tags">
+                <span class="course-chip">Data Structures &amp; Algorithms</span>
+                <span class="course-chip">Machine Learning</span>
+                <span class="course-chip">Probability &amp; Statistics</span>
+                <span class="course-chip">Database Systems</span>
+                <span class="course-chip">Web Technologies</span>
+              </div>
+            </div>
+
+            <div class="quick-contact-card">
+              <h4>Quick Connect</h4>
+              <div class="quick-item">
+                <span class="q-label">Email:</span>
+                <a href="mailto:akhilkiu10@gmail.com" class="q-val">akhilkiu10@gmail.com</a>
+              </div>
+              <div class="quick-item">
+                <span class="q-label">Phone:</span>
+                <span class="q-val">+91-8919562972</span>
+              </div>
+              <div class="quick-item">
+                <span class="q-label">Location:</span>
+                <span class="q-val">Visakhapatnam / Guwahati, India</span>
+              </div>
+              <div class="quick-item">
+                <span class="q-label">Resume:</span>
+                <a href="resume.html" class="q-link">View Full Web Resume &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">A curated view of languages, frameworks, AI libraries, and cloud infrastructure I use daily.</p>
+        </div>
+
+        <div class="skills-filter-tabs">
+          <button class="skill-tab active" data-filter="all">All</button>
+          <button class="skill-tab" data-filter="frontend">Frontend</button>
+          <button class="skill-tab" data-filter="backend">Backend</button>
+          <button class="skill-tab" data-filter="ai">AI &amp; Agentic</button>
+          <button class="skill-tab" data-filter="database">Databases</button>
+          <button class="skill-tab" data-filter="cloud">Cloud &amp; DevOps</button>
+          <button class="skill-tab" data-filter="tools">Languages &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- AI & Agentic -->
+          <div class="skill-card" data-category="ai">
+            <div class="skill-icon-wrap">🤖</div>
+            <div class="skill-info">
+              <h4>LangChain</h4>
+              <p>Autonomous agents, tool calling, chains</p>
+            </div>
+            <span class="skill-pill">AI</span>
+          </div>
+
+          <div class="skill-card" data-category="ai">
+            <div class="skill-icon-wrap">⚡</div>
+            <div class="skill-info">
+              <h4>Groq API &amp; LLMs</h4>
+              <p>Fast inference, Llama models, Qwen Vision</p>
+            </div>
+            <span class="skill-pill">AI</span>
+          </div>
+
+          <div class="skill-card" data-category="ai">
+            <div class="skill-icon-wrap">👁️</div>
+            <div class="skill-info">
+              <h4>Multi-Modal Vision</h4>
+              <p>Image parsing to structured JSON data</p>
+            </div>
+            <span class="skill-pill">AI</span>
+          </div>
+
+          <div class="skill-card" data-category="ai">
+            <div class="skill-icon-wrap">🛡️</div>
+            <div class="skill-info">
+              <h4>Guardrails &amp; Evals</h4>
+              <p>Anti-hallucination, ID verification, checks</p>
+            </div>
+            <span class="skill-pill">AI</span>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap">⚛️</div>
+            <div class="skill-info">
+              <h4>React.js &amp; React 19</h4>
+              <p>Components, hooks, suspense, lazy loading</p>
+            </div>
+            <span class="skill-pill">Frontend</span>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap">🔄</div>
+            <div class="skill-info">
+              <h4>Redux Toolkit</h4>
+              <p>Global state management, slices, selectors</p>
+            </div>
+            <span class="skill-pill">Frontend</span>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap">🧭</div>
+            <div class="skill-info">
+              <h4>React Router</h4>
+              <p>Dynamic routing, protected routes, loaders</p>
+            </div>
+            <span class="skill-pill">Frontend</span>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap">🎨</div>
+            <div class="skill-info">
+              <h4>Tailwind CSS</h4>
+              <p>Responsive design, modern aesthetics, DaisyUI</p>
+            </div>
+            <span class="skill-pill">Frontend</span>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap">🎈</div>
+            <div class="skill-info">
+              <h4>Streamlit</h4>
+              <p>Interactive web interfaces for AI agents</p>
+            </div>
+            <span class="skill-pill">Frontend</span>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap">🟢</div>
+            <div class="skill-info">
+              <h4>Node.js</h4>
+              <p>Asynchronous runtime, event loop, REST</p>
+            </div>
+            <span class="skill-pill">Backend</span>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap">🚂</div>
+            <div class="skill-info">
+              <h4>Express.js</h4>
+              <p>Modular routing, custom middleware, RESTful</p>
+            </div>
+            <span class="skill-pill">Backend</span>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap">💬</div>
+            <div class="skill-info">
+              <h4>Socket.io</h4>
+              <p>Real-time bidirectional WebSockets</p>
+            </div>
+            <span class="skill-pill">Backend</span>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap">🔐</div>
+            <div class="skill-info">
+              <h4>Auth &amp; Security</h4>
+              <p>JWT cookies, bcrypt hashing, CORS, validation</p>
+            </div>
+            <span class="skill-pill">Backend</span>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap">💳</div>
+            <div class="skill-info">
+              <h4>Razorpay API</h4>
+              <p>Server-side orders, webhooks, payments</p>
+            </div>
+            <span class="skill-pill">Backend</span>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-card" data-category="database">
+            <div class="skill-icon-wrap">🍃</div>
+            <div class="skill-info">
+              <h4>MongoDB &amp; Atlas</h4>
+              <p>Compound indexes, $or/$and queries, populate</p>
+            </div>
+            <span class="skill-pill">Database</span>
+          </div>
+
+          <div class="skill-card" data-category="database">
+            <div class="skill-icon-wrap">🗄️</div>
+            <div class="skill-info">
+              <h4>SQLite &amp; PostgreSQL</h4>
+              <p>Relational schemas, foreign keys, SQL tools</p>
+            </div>
+            <span class="skill-pill">Database</span>
+          </div>
+
+          <!-- Cloud & DevOps -->
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-icon-wrap">☁️</div>
+            <div class="skill-info">
+              <h4>AWS EC2, SES &amp; IAM</h4>
+              <p>Ubuntu VM hosting, transactional emails</p>
+            </div>
+            <span class="skill-pill">DevOps</span>
+          </div>
+
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-icon-wrap">🛡️</div>
+            <div class="skill-info">
+              <h4>Nginx &amp; Cloudflare</h4>
+              <p>Reverse proxy, custom domain, SSL, DNS</p>
+            </div>
+            <span class="skill-pill">DevOps</span>
+          </div>
+
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-icon-wrap">⚙️</div>
+            <div class="skill-info">
+              <h4>PM2 &amp; Linux</h4>
+              <p>Process supervisor, zero downtime, SSH</p>
+            </div>
+            <span class="skill-pill">DevOps</span>
+          </div>
+
+          <!-- Languages & Tools -->
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap">💛</div>
+            <div class="skill-info">
+              <h4>JavaScript (ES6+)</h4>
+              <p>Async/await, closures, prototypes, DOM</p>
+            </div>
+            <span class="skill-pill">Languages</span>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap">🐍</div>
+            <div class="skill-info">
+              <h4>Python</h4>
+              <p>Data science, AI scripting, LangChain, SQLite</p>
+            </div>
+            <span class="skill-pill">Languages</span>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap">🧪</div>
+            <div class="skill-info">
+              <h4>Jest &amp; React Testing Library</h4>
+              <p>Unit &amp; integration testing, mock flows</p>
+            </div>
+            <span class="skill-pill">Testing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Projects That Ship &amp; Solve Problems</h2>
+          <p class="section-subtitle">Real-world applications combining full-stack architecture, agentic AI, and production deployment.</p>
+        </div>
+
+        <div class="featured-projects-list">
+
+          <!-- PROJECT 1: SHOPPING AGENT -->
+          <article class="project-featured-card highlight-glow">
+            <div class="project-card-header">
+              <div class="project-eyebrow">
+                <span class="eyebrow-pill new-badge">Agentic AI &bull; Featured</span>
+              </div>
+              <h3 class="project-main-title">Shopping Agent — Autonomous Multi-Modal AI Shopping Assistant</h3>
+              <p class="project-tagline">
+                An intelligent conversational e-commerce agent powered by LangChain and Groq LLMs capable of natural language product discovery, vision-based image recognition, automated rating verification, and transactional ordering.
+              </p>
+            </div>
+
+            <div class="project-visual-banner">
+              <div class="mock-terminal">
+                <div class="mock-terminal-bar">
+                  <div class="dots-group"><span></span><span></span><span></span></div>
+                  <span class="mock-title">shopping_agent_workflow.py</span>
+                </div>
+                <div class="mock-content">
+                  <div class="terminal-chat-bubble user">
+                    <span class="sender-name">User:</span> "I uploaded honey.png. Find me organic honey under $20 with 4.5+ rating."
+                  </div>
+                  <div class="terminal-agent-step">
+                    <span class="step-badge">1. Tool Call</span> <code>describe_product_image("honey.png")</code> &rarr; <code>{"product_type": "honey", "is_organic": true}</code>
+                  </div>
+                  <div class="terminal-agent-step">
+                    <span class="step-badge">2. Tool Call</span> <code>search_products(query="honey", max_price=20, is_organic=true)</code> &rarr; 3 items
+                  </div>
+                  <div class="terminal-agent-step">
+                    <span class="step-badge">3. Tool Call</span> <code>get_rating(product_id=1)</code> &rarr; <code>★4.8 (142 reviews)</code>
+                  </div>
+                  <div class="terminal-chat-bubble assistant">
+                    <span class="sender-name">Agent:</span> "#1. Organic Raw Honey (ID:1) — $14.99 ★4.8 — Organic. Would you like to order it?"
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details-grid">
+              <div class="project-bullet-column">
+                <h4>Engineering Highlights</h4>
+                <ul class="clean-bullets">
+                  <li><strong>Autonomous Agent Reasoning:</strong> Created a LangChain agent using Groq's high-speed LLMs with multi-turn conversational memory, enabling multi-step decision chains without user micromanagement.</li>
+                  <li><strong>Custom Parametric SQL Tools:</strong> Implemented safe SQL parameterized search with keyword pattern matching across names, categories, price thresholds, and organic certification tags.</li>
+                  <li><strong>Multi-Modal Vision Recognition:</strong> Integrated vision models to inspect uploaded customer images (e.g. food, honey, oats) and extract structured JSON attributes for direct visual search.</li>
+                  <li><strong>Order Safety &amp; Guardrails:</strong> Built transactional checkout flow with anti-hallucination safeguards ensuring purchase confirmation only on verified product IDs from previous agent responses.</li>
+                  <li><strong>Streamlit Web App:</strong> Created an interactive UI featuring dual text/image inputs, reactive order status messages, and spinner feedback states.</li>
+                </ul>
+              </div>
+
+              <div class="project-meta-column">
+                <h4>Tech Stack</h4>
+                <div class="tech-chips-wrap">
+                  <span class="tech-chip">Python 3</span>
+                  <span class="tech-chip">LangChain</span>
+                  <span class="tech-chip">Groq API</span>
+                  <span class="tech-chip">Vision LLM</span>
+                  <span class="tech-chip">Streamlit</span>
+                  <span class="tech-chip">SQLite</span>
+                  <span class="tech-chip">dotenv</span>
+                </div>
+
+                <div class="project-action-btns">
+                  <a href="https://github.com/AkhilYeddu/Project_Shopping_Agent" target="_blank" class="btn btn-primary btn-sm">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>View Repository</span>
+                  </a>
+                  <button class="btn btn-outline btn-sm" onclick="openProjectModal('shopping-agent')">
+                    <span>Architecture Deep-Dive</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: DEVTINDER -->
+          <article class="project-featured-card">
+            <div class="project-card-header">
+              <div class="project-eyebrow">
+                <span class="eyebrow-pill">Full-Stack MERN &bull; Cloud Deployed</span>
+              </div>
+              <h3 class="project-main-title">DevTinder — Full-Stack Developer Networking Platform</h3>
+              <p class="project-tagline">
+                A Tinder-inspired networking web application for software developers featuring live swipes, relationship-aware recommendations, real-time messaging, subscription payments, and AWS cloud deployment.
+              </p>
+            </div>
+
+            <div class="project-details-grid">
+              <div class="project-bullet-column">
+                <h4>Engineering Highlights</h4>
+                <ul class="clean-bullets">
+                  <li><strong>Relationship-Aware Feed:</strong> Modeled complex connection requests in MongoDB using Mongoose pre-save hooks and compound indexes. Executed optimized <code>$or/$and/$nin/$ne</code> queries with populate to deliver a duplicate-free user discovery feed.</li>
+                  <li><strong>Security &amp; Auth:</strong> Built robust authentication with bcrypt password hashing, JWT stored in HTTP-only cookies (7-day lifespan), reusable middleware guards, and comprehensive payload validation on modular Express routers.</li>
+                  <li><strong>Real-Time Messaging &amp; Payments:</strong> Integrated Socket.io for instantaneous one-on-one developer chat, alongside Razorpay payment gateway integration (server-side order creation, Payment model, signature webhook verification).</li>
+                  <li><strong>Automated Cron &amp; AWS SES:</strong> Configured daily background notification jobs using <code>node-cron</code> and Amazon SES to alert developers of pending requests.</li>
+                  <li><strong>Production AWS Architecture:</strong> Deployed live on AWS EC2 (Ubuntu) with Nginx reverse proxy, PM2 process supervisor, MongoDB Atlas database, and custom domain SSL via Cloudflare.</li>
+                </ul>
+              </div>
+
+              <div class="project-meta-column">
+                <h4>Tech Stack</h4>
+                <div class="tech-chips-wrap">
+                  <span class="tech-chip">React.js</span>
+                  <span class="tech-chip">Redux Toolkit</span>
+                  <span class="tech-chip">Node.js</span>
+                  <span class="tech-chip">Express.js</span>
+                  <span class="tech-chip">MongoDB Atlas</span>
+                  <span class="tech-chip">Socket.io</span>
+                  <span class="tech-chip">AWS EC2</span>
+                  <span class="tech-chip">Amazon SES</span>
+                  <span class="tech-chip">Razorpay</span>
+                  <span class="tech-chip">Nginx &amp; PM2</span>
+                  <span class="tech-chip">Cloudflare</span>
+                </div>
+
+                <div class="project-action-btns">
+                  <a href="https://devtinder-web.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                    <span>Live Demo</span>
+                  </a>
+                  <a href="https://github.com/AkhilYeddu/devTinder" target="_blank" class="btn btn-outline btn-sm">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>GitHub Backend</span>
+                  </a>
+                  <a href="https://github.com/AkhilYeddu/devTinder-web" target="_blank" class="btn btn-ghost btn-sm">
+                    <span>GitHub Frontend</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: EATZILLA -->
+          <article class="project-featured-card">
+            <div class="project-card-header">
+              <div class="project-eyebrow">
+                <span class="eyebrow-pill">React 19 &bull; Redux Toolkit &bull; Jest</span>
+              </div>
+              <h3 class="project-main-title">EatZilla — Food Ordering Web App</h3>
+              <p class="project-tagline">
+                A high-performance food ordering platform with live restaurant discovery, dynamic category filters, custom React hooks, Redux Toolkit cart architecture, and unit/integration test coverage.
+              </p>
+            </div>
+
+            <div class="project-details-grid">
+              <div class="project-bullet-column">
+                <h4>Engineering Highlights</h4>
+                <ul class="clean-bullets">
+                  <li><strong>Restaurant Discovery &amp; Navigation:</strong> Built real-time search, 4.5+ star rating filter, shimmer loading animations, collapsible menu accordions, and dynamic route parameter handling (<code>/restaurants/:id</code>).</li>
+                  <li><strong>State &amp; Custom Hooks:</strong> Engineered cart state with Redux Toolkit (add, remove, clear item actions) and synchronized user state with Context API. Designed custom hooks like <code>useOnlineStatus</code> and <code>useRestaurantMenu</code>.</li>
+                  <li><strong>Performance Optimization:</strong> Reduced bundle payload and improved initial paint via lazy loading and route code splitting (<code>React.lazy</code>, <code>Suspense</code>). Bundled with Parcel and styled with utility-first Tailwind CSS.</li>
+                  <li><strong>Comprehensive Test Suite:</strong> Wrote 12 unit and integration tests using Jest and React Testing Library spanning 6 test suites, verifying full checkout workflows, item quantity shifts, and edge conditions.</li>
+                </ul>
+              </div>
+
+              <div class="project-meta-column">
+                <h4>Tech Stack</h4>
+                <div class="tech-chips-wrap">
+                  <span class="tech-chip">React 19</span>
+                  <span class="tech-chip">Redux Toolkit</span>
+                  <span class="tech-chip">React Router</span>
+                  <span class="tech-chip">Tailwind CSS</span>
+                  <span class="tech-chip">Parcel</span>
+                  <span class="tech-chip">Jest</span>
+                  <span class="tech-chip">React Testing Library</span>
+                </div>
+
+                <div class="project-action-btns">
+                  <a href="https://github.com/AkhilYeddu/namaste-react" target="_blank" class="btn btn-primary btn-sm">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>View Repository</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- OTHER PROJECTS MINI CARDS -->
+        <div class="other-projects-heading">
+          <h3>Other Noteworthy Projects</h3>
+        </div>
+
+        <div class="other-projects-grid">
+          <div class="mini-project-card">
+            <div class="mini-card-top">
+              <span class="mini-folder-icon">🎬</span>
+              <a href="https://youtube-clone-three-snowy.vercel.app/" target="_blank" class="mini-link-icon" title="Live Demo">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h4>YouTube Clone</h4>
+            <p>Responsive, pixel-accurate web interface clone of YouTube built with pure HTML5 and semantic CSS3 flexbox/grid.</p>
+            <div class="mini-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Vercel</span>
+            </div>
+          </div>
+
+          <div class="mini-project-card">
+            <div class="mini-card-top">
+              <span class="mini-folder-icon">🎮</span>
+              <a href="https://github.com/AkhilYeddu" target="_blank" class="mini-link-icon" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+            <h4>Delivery Driver+</h4>
+            <p>2D arcade game built in Unity Engine with C# physics scripting, package pickup/delivery mechanics, and dynamic speed boosts.</p>
+            <div class="mini-tags">
+              <span>Unity</span>
+              <span>C#</span>
+              <span>Physics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education &amp; Credentials</h2>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>Indian Institute of Technology Guwahati (IIT Guwahati)</h3>
+                  <div class="degree-title">BSc. in Data Science &amp; Artificial Intelligence</div>
+                </div>
+                <span class="timeline-period">2023 &ndash; 2027</span>
+              </div>
+              <p class="timeline-desc">
+                Comprehensive training across core algorithms, statistical modeling, machine learning systems, database architectures, and web application design.
+              </p>
+              <div class="coursework-list">
+                <span class="badge-sub">Data Structures &amp; Algorithms</span>
+                <span class="badge-sub">Machine Learning</span>
+                <span class="badge-sub">Probability &amp; Statistics</span>
+                <span class="badge-sub">Database Management Systems</span>
+                <span class="badge-sub">Web Technologies</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>FIITJEE Jr. College, Visakhapatnam</h3>
+                  <div class="degree-title">Intermediate (MPC &bull; Math, Physics, Chemistry)</div>
+                </div>
+                <span class="timeline-period">2020 &ndash; 2022</span>
+              </div>
+              <p class="timeline-desc">
+                Rigorous preparation in advanced mathematics, analytical reasoning, and physics fundamentals.
+              </p>
+              <div class="score-highlight">
+                <strong>Score:</strong> 902 / 1000
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME CALLOUT SECTION -->
+    <section class="section resume-callout-section">
+      <div class="container">
+        <div class="resume-callout-box">
+          <div class="resume-callout-content">
+            <span class="section-tag">ATS-Ready Document</span>
+            <h3>Looking for my updated 1-page resume?</h3>
+            <p>Includes complete project details (DevTinder, EatZilla, AI Shopping Agent), technical skills, coursework, and contact links.</p>
+          </div>
+          <div class="resume-callout-actions">
+            <a href="Akhil_Yeddu_Resume.pdf" target="_blank" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download PDF (1-Page)</span>
+            </a>
+            <a href="resume.html" class="btn btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+              <span>View Interactive Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Interested in hiring me for an internship or collaborating on a project? My inbox is always open.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card-info">
+            <h3>Contact Information</h3>
+            <p>Feel free to reach out via email, phone, or LinkedIn. I typically respond within 24 hours.</p>
+
+            <div class="contact-info-list">
+              <div class="contact-info-row" onclick="copyEmail()">
+                <div class="icon-bubble">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <span class="label">Email (Click to copy)</span>
+                  <div class="value">akhilkiu10@gmail.com</div>
+                </div>
+              </div>
+
+              <div class="contact-info-row">
+                <div class="icon-bubble">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <span class="label">Phone</span>
+                  <div class="value">+91-8919562972</div>
+                </div>
+              </div>
+
+              <div class="contact-info-row">
+                <div class="icon-bubble">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <span class="label">Location</span>
+                  <div class="value">Visakhapatnam &bull; IIT Guwahati, India</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-circles-row">
+              <a href="https://github.com/AkhilYeddu" target="_blank" class="circle-btn" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="https://linkedin.com/in/akhil-yeddu" target="_blank" class="circle-btn" title="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form-glass" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" required placeholder="e.g. John Doe" />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" required placeholder="e.g. john@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" required placeholder="e.g. Full Stack Internship Opportunity" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" required placeholder="Hi Akhil, we loved your projects and would like to discuss..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <span class="brand-monogram">AY</span>
+        <p>&copy; 2026 Akhil Yeddu. Built with clean code, CSS &amp; Passion.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Back to Top</a>
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/AkhilYeddu" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/akhil-yeddu" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARCHITECTURE MODAL -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-window">
+      <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+      <div class="modal-body" id="modal-content">
+        <!-- Injected via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
